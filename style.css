@@ -1,0 +1,54 @@
+body {
+    background-color: #dedede;
+    margin: 0;
+}
+
+h1 {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+p {
+    font-size: 25px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* MOBILE FIRST */
+div {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+}
+
+div img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+/* TABLET */
+@media screen and (min-width: 772px) {
+
+    div {
+        display: inline-block;
+        width: 45%;
+        vertical-align: top;
+    }
+
+    div img {
+        max-height: 30vh;
+        width: auto;
+    }
+}
+
+/* LARGE */
+@media screen and (min-width: 998px) {
+
+    div {
+        width: 30%;
+        display: inline-block;
+    }
+}
